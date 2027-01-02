@@ -17,16 +17,18 @@
       --text:#edf0e9; --muted:#a7afa2; --soft:#778173;
       --line:#2b342a; --accent:#c6d6a2; --accent-ink:#172014;
       --link:#d7e5bc; --shadow:0 18px 55px rgba(0,0,0,.18);
+      --grid-line:rgba(198,214,162,.045); --grid-line-major:rgba(198,214,162,.13);
     }
     [data-theme="light"] {
       --bg:#f4f6f0; --surface:#fff; --surface-2:#edf1e8;
       --text:#20271e; --muted:#5e6959; --soft:#7d8878;
       --line:#dfe6d9; --accent:#536d3b; --accent-ink:#fff;
       --link:#405b2e; --shadow:0 18px 55px rgba(35,50,25,.07);
+      --grid-line:rgba(83,109,59,.075); --grid-line-major:rgba(83,109,59,.20);
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:32px}
-    body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.7;letter-spacing:-.012em;transition:background .25s,color .25s}
+    body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px),linear-gradient(var(--grid-line-major) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line-major) 1px,transparent 1px);background-size:40px 40px,40px 40px,200px 200px,200px 200px;background-position:-1px -1px,-1px -1px,-1px -1px,-1px -1px;background-attachment:fixed;color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.7;letter-spacing:-.012em;transition:background-color .25s,color .25s}
     a{color:var(--link);text-decoration:none}
     a:hover{text-decoration:underline;text-underline-offset:4px}
     button{font:inherit}
@@ -263,7 +265,7 @@
           <a class="contact-email" href="mailto:banduchodevinaysaipavan@gmail.com">banduchodevinaysaipavan@gmail.com ↗</a>
         </div>
       </section>
-      <footer><span>© 2026 Vinay Sai Pavan Banduchode</span></footer>
+      <footer><span>© 2027 Vinay Sai Pavan Banduchode</span></footer>
     </main>
   </div>
   <script>
